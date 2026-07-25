@@ -24,37 +24,6 @@ The **Train Search Platform** is a web-based application that allows users to se
 
 
 
-## 📷 Screenshots
-
-![Results](Results/A.png)
-
----
-
-![Results](Results/B.png)
-
----
-
-![Results](Results/C.png)
-
----
-
-![Results](Results/D.png)
-
----
-
-![Results](Results/E.png)
-
----
-
-![Results](Results/F.png)
-
----
-
-![Results](Results/G.png)
-
-
----
-
 
 ## 🌍 Live Demo  
 🚀 **[Click here to visit the live site](https://train-ticket-rvn.vercel.app/)**
@@ -75,7 +44,7 @@ The **Train Search Platform** is a web-based application that allows users to se
 
 ### 1️⃣ Clone the Repository
 ```sh
-git clone https://github.com/ABC11xyz/Train-Ticket.git
+git clone https://github.com/RAJVEERSINGH58/TrainConnect
 cd Train-Ticket
 ```  
 
